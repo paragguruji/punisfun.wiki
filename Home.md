@@ -1,8 +1,10 @@
 # Welcome to the PunIsFun wiki!
 
-This is where we'll keep all our notes from our studies.
+This project is an attempt to accomplish the Semeval 2017's pun detection task (task 7), formally named as [Detection and Interpretation of English Puns](http://alt.qcri.org/semeval2017/task7/) 
 
-This page should get improved as we go on with the project to include the introduction to the Semeval task and to our approach.
-We can look at it as the abstract of our potential paper on this topic.
 
-Please create new pages for relevant topics as we read/study different literature and take notes.
+> This page will evolve with the project to include the introduction to the Semeval task and of our approach.
+> We can look at it as the abstract of our potential paper on this topic.
+
+
+> We'll create new pages for each relevant topic as we read/study different literature and take notes.
